@@ -136,5 +136,13 @@ window.TRIPS = [
     { type:"hotel", date:"2026-11-30", checkin:"17:00", checkout:{date:"2026-12-01", time:null},
       name:"アクセスイン西尾", address:"愛知県西尾市花ノ木町4-64", tel:"0563-55-0240",
       facts:{ "予約受付番号":"RYa0nsbk83", "部屋":"ツイン・禁煙", "食事":"朝食付き（プラン名から）", "支払い":"一括精算（現地払いなし）" } }
+  ]},
+  { id:"tokyo2612", title:"東京出張",
+    warnings:[ "12/8〜12/12の5泊は宿泊の予約がありません" ],
+    items:[
+    { type:"flight", date:"2026-12-08", dep:{time:"16:45", place:"大分空港"}, arr:{time:"18:15", place:"羽田空港"},
+      name:"JAL 672便", facts:{ "座席":"3C（クラスJ）" } },
+    { type:"flight", date:"2026-12-13", dep:{time:"12:05", place:"羽田空港"}, arr:{time:"13:50", place:"大分空港"},
+      name:"JAL 665便", facts:{ "座席":"6C（クラスJ）" } }
   ]}
 ];
